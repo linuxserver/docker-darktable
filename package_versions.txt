@@ -92,7 +92,7 @@ glibc                                          2.44+r78+gfcfb867c58ab-1    alpm
 glslang                                        1:1.4.363.0-1               alpm                           
 glu                                            9.0.3-3                     alpm                           
 glycin                                         2.2.6-2                     alpm                           
-gmic                                           4.1.0-1                     alpm                           
+gmic                                           4.1.1-1                     alpm                           
 gmp                                            6.3.0-3                     alpm                           
 gnulib-l10n                                    20241231-1                  alpm                           
 gnupg                                          2.4.9-4                     alpm                           
